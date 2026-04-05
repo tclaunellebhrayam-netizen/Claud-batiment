@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>CLAUNELLE CONSTRUCTION</title>
+
+    <style>
+      /* nouveau css */
+          .hero {
+  background: #333;
+  color: #fff;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+/* boutons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px 5px 0 0;
+  text-decoration: none;
+  border-radius: 4px;
+}
+/* bouton principal */
+.btn-main {
+  background: orange;
+  color: #fff;
+}
+
+/* bouton secondaire */
+.btn-outline-light {
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+    .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+}
+/* section heros */
+.hero img {
+  height: 60vh;
+  object-fit: cover;
+}
+
+  .why-section {
+      padding: 80px 0;
+      background-color: #f8f9fa;
+    }
+
+    .why-card {
+      padding: 30px;
+      border-radius: 15px;
+      background: #fff;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .why-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .why-icon {
+      font-size: 40px;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+
+    .why-title {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+/* section temoignage */
+.testimonial-section {
+      background: #f8f9fa;
+      padding: 60px 0;
+    }
+
+    .testimonial-card {
+      border: none;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      background: #fff;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .testimonial-img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 3px solid #0d6efd;
+    }
+
+    .testimonial-name {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .testimonial-text {
+      font-size: 14px;
+      color: #555;
+    }
+    /* demande un devis */
+     .cta-section {
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+  }
+
+  .cta-section h2 {
+    font-weight: 700;
+  }
+
+  .cta-section p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 18px;
+  }
+
+  .cta-section .btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+  }
+
+  .cta-section .btn:hover {
+    transform: scale(1.05);
+  }
+    </style>
+</head>
+<body>
+  <header>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dack fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">CC/Batiment</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+             <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+             <a class="nav-link" href="A-propos.html">A-propos</a>
+            </li>
+            <li class="nav-item">
+             <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item dropdown">
+             <a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Service
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Construction de bâtiments</a></li>
+              <li><a class="dropdown-item" href="#">Rénovation et réhabilitation</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Études et conception de projets</a></li>
+            </ul>
+        </ul>
+         <form class="d-flex" role="search">
+         <input class="form-control me-2" type="search" placeholder="Recherche" aria-label="Search"/>
+         <button class="btn btn-outline-warning" type="submit">Recherche</button>
+        </form>
+    </div>  
+  </nav>
+  <!-- HEADER -->
+<section class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7">
+        <h1>Claunelle Construction</h1>
+         <p>
+          Nous construisons et commercialisons des bâtiments modernes, solides et durables.  
+          Faites confiance à notre expertise pour réaliser vos projets.
+         </p>
+
+        <a href="A-propos.html" class="btn btn-main">Nos services</a>
+        <a href="contact.html" class="btn btn-outline-light">Contactez-nous</a>
+
+      </div>
+    </div>
+  </div>
+</section>
+</header>
+<main>
+<!-- section heros -->
+<section class="hero position-relative text-center text-white">
+  <img src="Assets/pages/images/pexels-davidelocatelli-2383649.jpg" 
+       class="w-100" 
+       style="height:80vh; object-fit:cover;" 
+       alt="">
+  
+  <div class="position-absolute top-50 start-50 translate-middle">
+    <h3>"CC/Batiment"</h3>
+    <H1>VOTRE PARTENAIRE DE CONFIANCE</H1>
+    <p class="text-white fw-bold text-center">Notre site est actuellement en cours de construction afin de vous offrir une expérience moderne et performante.
+     Nous travaillons chaque jour à améliorer le design, les fonctionnalités et la qualité de nos services.
+
+    </p>
+  </div>
+</section>
+<!-- notre expérience -->
+<section class="why-section">
+  <div class="container text-center">
+    
+    <h2 class="mb-3">Pourquoi nous choisir</h2>
+    <p class="mb-5 text-muted">Un partenaire fiable pour tous vos projets de construction</p>
+
+    <div class="row g-4">
+
+      <!-- Item 1 -->
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="bi bi-award why-icon"></i>
+          <h5 class="why-title">Expérience</h5>
+          <p>Plusieurs années d’expertise dans la réalisation de projets publics et privés.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="bi bi-people why-icon"></i>
+          <h5 class="why-title">Équipe Qualifiée</h5>
+          <p>Des professionnels compétents pour garantir un travail de qualité.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="bi bi-clock-history why-icon"></i>
+          <h5 class="why-title">Respect des Délais</h5>
+          <p>Nous livrons vos projets dans les délais convenus avec rigueur.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="bi bi-building-check why-icon"></i>
+          <h5 class="why-title">Qualité Garantie</h5>
+          <p>Utilisation de matériaux durables et respect des normes.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="testimonial-section">
+  <div class="container">
+    <h2 class="text-center mb-5">Témoignages</h2>
+
+    <div class="row g-4">
+
+      <!-- Témoignage 1 -->
+      <div class="col-md-3">
+        <div class="testimonial-card">
+          <img src="Assets/pages/images/pexels-travel-with-lenses-734723610-36687796.jpg" class="testimonial-img" alt="">
+          <p class="testimonial-text">
+            "Travail propre, rapide et efficace. Mon projet a été parfaitement réalisé selon mes attentes."
+          </p>
+          <div class="testimonial-name">Oven TSUMBU</div>
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="col-md-3">
+        <div class="testimonial-card">
+          <img src="Assets/pages/images/pexels-sanketgraphy-34014556.jpg" class="testimonial-img" alt="">
+          <p class="testimonial-text">
+            "Une équipe très professionnelle, les travaux ont été réalisés dans les délais avec une qualité impeccable."
+          </p>
+          <div class="testimonial-name">Mignon YANN</div>
+        </div>
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="col-md-3">
+        <div class="testimonial-card">
+          <img src="Assets/pages/images/pexels-dani-islas-1570912962-32422009.jpg" class="testimonial-img" alt="">
+          <p class="testimonial-text">
+            "Je suis vraiment satisfait de la construction de ma maison, le suivi du chantier était sérieux du début à la fin."
+          </p>
+          <div class="testimonial-name">Ezechiel MASSIALA</div>
+        </div>
+      </div>
+
+      <!-- Témoignage 4 -->
+      <div class="col-md-3">
+        <div class="testimonial-card">
+          <img src="Assets/pages/images/pexels-isaiah-galadima-2154285729-33176036.jpg" class="testimonial-img" alt="">
+          <p class="testimonial-text">
+            "Le respect des normes et la finition sont excellents, je recommande vivement cette entreprise."
+          </p>
+          <div class="testimonial-name">Jérémie ALEXANDRE</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- demande un devis -->
+<section class="cta-section text-center text-white">
+  <div class="container">
+    
+    <h2 class="mb-3">Prêt à concrétiser votre projet ?</h2>
+    <p class="mb-4">
+      Contactez-nous dès aujourd’hui pour obtenir un devis gratuit et personnalisé.
+      Notre équipe est à votre écoute pour donner vie à vos idées.
+    </p>
+
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="devis.html" class="btn btn-light btn-lg">Demander un devis gratuit</a>
+      <a href="contact.html" class="btn btn-outline-light btn-lg">Parlez-nous de votre projet</a>
+    </div>
+
+  </div>
+</section>
+</main>
+
+    <footer class="footer bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Logo / Description -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold">CLAUNELLE CONSTRUCTION</h4>
+        <p>
+          Spécialistes en construction moderne, nous réalisons vos projets 
+          avec qualité, sécurité et professionnalisme.
+        </p>
+      </div>
+            <!-- Liens rapides -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Liens rapides</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="footer-link">Accueil</a></li>
+          <li><a href="A-propos.html" class="footer-link">À propos</a></li>
+          <li><a href="#" class="footer-link">Services</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+        <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Contact</h5>
+        <p>Email : contact@CC/Batiment.com</p>
+        <p>Téléphone : +242 068203897</p>
+        <p>Adresse : Pointe-Noire, Congo</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+     <!-- Bas du footer -->
+    <div class="text-center">
+      <p class="mb-0">
+        © 2026 Claunelle Construction | Vision créativité Avenir
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

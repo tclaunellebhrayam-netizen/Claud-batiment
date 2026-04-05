@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>CLAUNELLE CONSTRUCTION</title>
+
+     <!-- CSS -->
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .contact-section {
+      padding: 60px 0;
+    }
+
+    /* Bloc gauche */
+    .contact-info {
+      background-color: #000;
+      color: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      height: 100%;
+    }
+        .contact-info p {
+      color: #ccc;
+    }
+
+    /* Formulaire */
+    .contact-form {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Champs */
+    .form-control {
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+        .form-control:focus {
+      border-color: #ff6600;
+      box-shadow: 0 0 8px rgba(255,102,0,0.3);
+    }
+
+    /* Bouton */
+    .btn-contact {
+      background-color: #ff6600;
+      color: white;
+      border-radius: 8px;
+      padding: 12px;
+      transition: 0.3s;
+    }
+
+    .btn-contact:hover {
+      background-color: #e65c00;
+      transform: scale(1.03);
+    }
+    </style>
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dack fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">CC/Batiment</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+             <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+             <a class="nav-link" href="A-propos.html">A-propos</a>
+            </li>
+            <li class="nav-item">
+             <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item dropdown">
+             <a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Service
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Construction de bâtiments</a></li>
+              <li><a class="dropdown-item" href="#">Rénovation et réhabilitation</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Études et conception de projets</a></li>
+            </ul>
+        </ul>
+         <form class="d-flex" role="search">
+         <input class="form-control me-2" type="search" placeholder="Recherche" aria-label="Search"/>
+         <button class="btn btn-outline-warning" type="submit">Recherche</button>
+        </form>
+    </div>  
+  </nav>
+  <section class="contact-section">
+  <div class="container">
+    <h2 class="text-center mb-5">Contactez-nous</h2>
+
+    <div class="row g-4">
+
+      <!-- Infos -->
+      <div class="col-md-5">
+        <div class="contact-info">
+          <h4>Informations</h4>
+          <p>Email : contact@CC/Batiment.com</p>
+          <p>Téléphone : +242 068203897</p>
+          <p>Adresse : Pointe-Noire, Congo</p>
+          <p>
+            Nous sommes disponibles pour vous accompagner dans tous vos projets de construction.
+          </p>
+        </div>
+      </div>  
+       <!-- Formulaire -->
+      <div class="col-md-7">
+        <div class="contact-form">
+          <form>
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <input type="text" class="form-control" placeholder="Votre nom" required>
+              </div>
+
+              <div class="col-md-6 mb-3">
+                <input type="email" class="form-control" placeholder="Votre email" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Sujet">
+            </div>
+                        <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Votre message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-contact w-100 bg-primary">
+              Envoyer le message
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+   <footer class="footer bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Logo / Description -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold">CLAUNELLE CONSTRUCTION</h4>
+        <p>
+          Spécialistes en construction moderne, nous réalisons vos projets 
+          avec qualité, sécurité et professionnalisme.
+        </p>
+      </div>
+            <!-- Liens rapides -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Liens rapides</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="footer-link">Accueil</a></li>
+          <li><a href="A-propos.html" class="footer-link">À propos</a></li>
+          <li><a href="#" class="footer-link">Services</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+        <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Contact</h5>
+        <p>Email : contact@CC/Batiment.com</p>
+        <p>Téléphone : +242 068203897</p>
+        <p>Adresse : Pointe-Noire, Congo</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+     <!-- Bas du footer -->
+    <div class="text-center">
+      <p class="mb-0">
+        © 2026 Claunelle Construction | Vision créativité Avenir
+      </p>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
